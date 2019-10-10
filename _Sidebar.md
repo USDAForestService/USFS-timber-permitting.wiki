@@ -1,7 +1,8 @@
 Home
 * [Background](https://github.com/18F/USFS-timber-permitting/wiki#background)
 * [Problem statement](https://github.com/18F/USFS-timber-permitting/wiki#problem-statement)
-* Product vision 
+* [Product vision](https://github.com/18F/USFS-timber-permitting/wiki#product-vision
+* Approach
 
 How we work
 * [Roles](https://github.com/18F/USFS-timber-permitting/wiki/Roles)
