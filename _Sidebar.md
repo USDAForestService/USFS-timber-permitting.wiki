@@ -5,5 +5,6 @@ Home
 
 How we work
 * Roles
+* Team practices 
 * USFS Design System
 
