@@ -34,7 +34,7 @@ A successful solution would
 * USFS loses the necessary time to migrate to a modern platform before support for the legacy system loses support
 * USFS is unable to meet users’ need to adapt their workflows in order to comply with policy changes
 
-## Product Vision
+## Product vision
 Instead of the way things are now, the Forest Service could build integrated, modern tools to streamline forest product delivery processes so that permitting and contracting staff can more efficiently serve the public and respond to changing demands and authorities while increasing active management of forest restoration.
 
 ## Approach
