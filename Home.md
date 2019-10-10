@@ -39,7 +39,7 @@ Instead of the way things are now, the Forest Service could build integrated, mo
 
 ## Approach
 
-That Path Analysis resulted in recommendations that the Forest Service continue working with 18F on an E&I to de-risk an acquisition focused on fuelwood permitting as the first module in their move away from legacy systems. 
+Our Path Analysis resulted in recommendations that the Forest Service continue working with 18F on an E&I to de-risk an acquisition focused on fuelwood permitting as the first module in their move away from legacy systems. 
 
 ### What the project will entail
 * In-depth field research to assess the needs of permit purchasers and frontliners and prototype and validate solutions
