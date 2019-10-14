@@ -53,7 +53,7 @@ Our Path Analysis resulted in recommendations that the Forest Service continue w
 * A plan for piloting the first module in production (e.g., pilot location and scale)
 * A plan for long-term product ownership and product management
 
-### Timeline (each sprint is two weeks long
+### Timeline (each sprint is two weeks long)
 * Sprint 1: onboarding, desk research, discovery research planning, prototyping
 * Sprint 2: field research, data collection, and analysis
 * Sprint 3: ongoing design, research, and usability testing to refine concepts
