@@ -10,7 +10,7 @@ How we work
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 Ongoing updates
-* Timeline and deliverables
+* [Timeline and deliverables](https://github.com/18F/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
 User research 
 * 
