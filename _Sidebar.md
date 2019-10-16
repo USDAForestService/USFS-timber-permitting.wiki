@@ -6,7 +6,7 @@ Home
 
 How we work
 * [Roles](https://github.com/18F/USFS-timber-permitting/wiki/Roles)
-* Team practices 
+* [Team practices](https://github.com/18F/USFS-timber-permitting/wiki/Team-practices)
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 Ongoing updates
