@@ -12,7 +12,8 @@ How we work
 Ongoing updates
 * [Timeline and deliverables](https://github.com/18F/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
+Resources
+* [Design reference assets](https://github.com/USDAForestService/fs-open-forest/tree/master/design-deliverables/christmas-trees)
+
 User research 
-
-
 
