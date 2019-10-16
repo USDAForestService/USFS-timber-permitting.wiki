@@ -4,13 +4,12 @@
 * Kicked off the timber permitting E&I
 
 ## September 2019
-* Delivered the [Path Analysis report]()
+* Delivered the [Path Analysis report](https://docs.google.com/document/d/1OiVdIgFOLPS3Qb29ODbaxs1j6Y_Tq5ItPKSGsy-WlRs/edit#heading=h.v5efabp5ma22)
 
 ## August 2019
-* Delivered the timber sales Path Analysis [workshop summary]()
-
-## July 2019
-* Delivered the timber sales Path Analysis [topline report]()
+* Delivered the timber sales Path Analysis [workshop summary](https://docs.google.com/document/d/1Gd_gueqXP-BmBixVDlH4Q9o-cQgC8iUlz5L3pQHhxAw/edit)
+* Conducted a workshop with subject matter experts
+* Delivered the timber sales Path Analysis [topline report](https://docs.google.com/document/d/1OhNnN5AkU3ToB4911vpa4RIp64H8mQFcHyDz7qihGL0/edit)
 
 ## June 2019
-* Kicked off the timber sales Path Analysis
+* Timber sales Path Analysis kick off
