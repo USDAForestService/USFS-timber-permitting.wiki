@@ -13,6 +13,6 @@ Ongoing updates
 * [Timeline and deliverables](https://github.com/18F/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
 User research 
-* 
+
 
 
