@@ -6,7 +6,7 @@
 
 ## November 2019
 * Conducted field visit 1 - [Field visit 1 summary](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
-* [Firewood permitting visioning activity summary]()
+* [Firewood permitting visioning activity summary](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Firewood%20permitting%20-%20vision%20activity%20summary.pdf)
 
 ## October 2019
 * Kicked off the timber permitting E&I
