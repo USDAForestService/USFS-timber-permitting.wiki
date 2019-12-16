@@ -1,16 +1,16 @@
 Home
-* [Background](https://github.com/18F/USFS-timber-permitting/wiki#background)
-* [Problem statement](https://github.com/18F/USFS-timber-permitting/wiki#problem-statement)
-* [Product vision](https://github.com/18F/USFS-timber-permitting/wiki#product-vision)
-* [Approach](https://github.com/18F/USFS-timber-permitting/wiki#approach)
+* [Background](https://github.com/USDAForestService/USFS-timber-permitting/wiki#background)
+* [Problem statement](https://github.com/USDAForestService/USFS-timber-permitting/wiki#problem-statement)
+* [Product vision](https://github.com/USDAForestService/USFS-timber-permitting/wiki#product-vision)
+* [Approach](https://github.com/USDAForestService/USFS-timber-permitting/wiki#approach)
 
 How we work
-* [Roles](https://github.com/18F/USFS-timber-permitting/wiki/Roles)
-* [Team practices](https://github.com/18F/USFS-timber-permitting/wiki/Team-practices)
+* [Roles](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Roles)
+* [Team practices](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Team-practices)
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 Ongoing updates
-* [Timeline and deliverables](https://github.com/18F/USFS-timber-permitting/wiki/Timeline-and-deliverables)
+* [Timeline and deliverables](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
 Resources
 * [Design reference assets](https://github.com/USDAForestService/fs-open-forest/tree/master/design-deliverables/christmas-trees)
