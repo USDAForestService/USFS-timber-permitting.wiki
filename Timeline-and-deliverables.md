@@ -1,5 +1,13 @@
 # Timeline and deliverables 
 
+## December 2019
+* Conducted LEO field visit - [LEO field visit summary]() 
+* Usability tested [MVP mockups]( ) 
+
+## November 2019
+* Conducted field visit 1 - [Field visit 1 summary](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
+* [Firewood permitting visioning activity summary]()
+
 ## October 2019
 * Kicked off the timber permitting E&I
 
