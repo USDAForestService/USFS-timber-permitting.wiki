@@ -1,11 +1,11 @@
 # Welcome!
-
 This repo contains documentation describing our collaboration with the United States Forest Service focused on timber permitting. The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
 
 # Background
-A team from 18F partnered with the Forest Service on a Path Analysis to investigate timber contracting and permitting with a goal of making recommendations to improve functionality currently provided by legacy systems that enable the sale of timber contracts and forest product permits. 
+A team from 18F partnered with the Forest Service on a Path Analysis to investigate timber contracting and permitting with a goal of making recommendations to improve functionality currently provided by legacy systems that enable the sale of timber contracts and forest product permits. Our Path Analysis resulted in recommendations that the Forest Service continue working with 18F on an E&I to de-risk an acquisition focused on fuelwood permitting as a strategic first step in their move away from legacy systems. 
 
-## Problem statement 
+## Overarching problem statement | Timber information management 
+
 We have observed that access to—and creation of—timber management information isn’t
 * providing District and RO staff easy access to organized, meaningful data
 * adaptable to new and changing contract needs of sale preparers
@@ -14,7 +14,8 @@ We have observed that access to—and creation of—timber management informatio
 * placing information in context of a contract’s full lifecycle
 * user-modifiable after normal human error or changing conditions
 
-…which is causing
+...which is causing
+
 * confusion
 * lost data
 * incorrect data entry
@@ -24,25 +25,36 @@ We have observed that access to—and creation of—timber management informatio
 * delays in service delivery to forest customers
 
 A successful solution would
-* capture and organize data for improved decision making, not solely for compliance
+* capture and organize data for improved decision making, not solely for
+* compliance
+
 * support changes to timber contracting and agreements processes that improve and speed sales
 * check for and respond well to human error and changing conditions
 * allow training to focus on timber-specific knowledge to improve decision making
-* increase timely access to forest products for the public 
+* increase timely access to forest products for the public
 
-…before
-* USFS loses the necessary time to migrate to a modern platform before support for the legacy system loses support
-* USFS is unable to meet users’ need to adapt their workflows in order to comply with policy changes
+...before
 
-## Product vision
-Instead of the way things are now, the Forest Service could build integrated, modern tools to streamline forest product delivery processes so that permitting and contracting staff can more efficiently serve the public and respond to changing demands and authorities while increasing active management of forest restoration.
+* you lose the necessary time to migrate to a modern platform before support for
+* the legacy system loses support
+* you are unable to meet users’ need to adapt their workflows in order to comply
+* with policy changes
 
-## Approach
 
-Our Path Analysis resulted in recommendations that the Forest Service continue working with 18F on an E&I to de-risk an acquisition focused on fuelwood permitting as the first module in their move away from legacy systems. 
 
-### What the project will entail
-* In-depth field research to assess the needs of permit purchasers and frontliners and prototype and validate solutions
+***
+
+# Firewood permitting product vision
+We are building a convenient, interactive online service to give the public the information they need to plan safe trips to harvest firewood and get enforceable firewood permits without having to travel to a district office.
+
+### Success scenarios
+ - A member of the public decides they'd like to try getting firewood from their backyard forest for the first time. They're able to get the information and the permit they need to safely and legally get wood without leaving their home.
+ - A Forest Service Law Enforcement Officer is driving behind a vehicle that has a full bed of firewood. The officer can see that the wood was harvested legally and does not have to pull the vehicle over.
+ - A Forest Service administrator is asked to put together a report on timber sales in their region. They're able to easily pull data on online sales as well as sales processed via legacy systems into a single report.
+
+
+## What the project will entail
+* In-depth field research to assess the needs of permit purchasers, law enforcement officers, and frontliners and prototype and validate solutions
 * Research to develop a plan for successfully piloting the first module in production
 * Research into technical and policy constraints that will impact development
 * Collaboration with Forest Service and USDA cybersecurity personnel to identify and plan for bureaucratic approval processes that may be needed in order to move the next module into production 
