@@ -1,7 +1,7 @@
 Home
 * [Background](https://github.com/USDAForestService/USFS-timber-permitting/wiki#background)
 * [Problem statement](https://github.com/USDAForestService/USFS-timber-permitting/wiki#problem-statement)
-* [Product vision](https://github.com/USDAForestService/USFS-timber-permitting/wiki#product-vision)
+* [Product vision](https://github.com/USDAForestService/USFS-timber-permitting/wiki#firewood-permitting-product-vision)
 * [Approach](https://github.com/USDAForestService/USFS-timber-permitting/wiki#approach)
 
 How we work
