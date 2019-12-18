@@ -1,4 +1,4 @@
-## Goal of this trip
+## Goal of this research
 
 ## Key documents
 
