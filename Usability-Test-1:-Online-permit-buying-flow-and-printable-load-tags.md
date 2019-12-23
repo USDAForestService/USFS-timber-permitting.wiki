@@ -13,8 +13,8 @@ We wanted to explore what a MVP, end-to-end online firewood permitting process c
 ### Parity with Christmas tree permits
 Going into this design round, we wanted to explore if the basic flow of Christmas tree permitting would work for firewood permits. We used the Christmas tree task flow as a base and added adjustments as needed to account for the unique compliance and program needs of firewood programs.
 
-
 ### Self-print load tags
+While we plan to pilot with forests that have simpler firewood programs and may not require load tags, we chose to integrate a printable load tag into this round so that we could identify where the concept needed to be introduced and explained. We also shared initial load tag designs with Forest Service staff and collected their feedback. 
 
 ## Research logistics
 
