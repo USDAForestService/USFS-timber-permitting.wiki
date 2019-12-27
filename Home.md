@@ -44,7 +44,12 @@ A successful solution would
 
 ***
 
-# Firewood permitting product vision
+## Firewood permitting problem statement
+Currently, there are few ways for members of the public who wish to harvest firewood from national forests to get firewood permits. Most forests require permit purchasers to travel to remote district ranger offices during business hours to get their permits in person. 
+
+We’ve observed that the requirement to get a permit in person from a district office during business hours (1) makes it difficult and sometimes impossible for potential permit purchasers to get permits when they need them, and (2) causes frustration for frontliners who struggle to keep up with the demand for in-office permits during peak times. Many district offices have closed in recent years making the journey for permits longer and less convenient for some people. More office closures are planned, which will amplify the problem.   
+
+## Firewood permitting product vision
 We are building a convenient, interactive online service to give the public the information they need to plan safe trips to harvest firewood and get enforceable firewood permits without having to travel to a district office.
 
 ### Success scenarios
