@@ -10,6 +10,8 @@ How we work
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 Ongoing updates
+* [Product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap)
+* [MVP pilot plan]()
 * [Timeline and deliverables](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
 Resources
