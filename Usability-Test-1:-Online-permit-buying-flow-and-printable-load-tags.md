@@ -20,4 +20,6 @@ While we plan to pilot with forests that have simpler firewood programs and may 
 
 ## Participants
 
-## Key themes
+## Findings
+
+## Recommendations
