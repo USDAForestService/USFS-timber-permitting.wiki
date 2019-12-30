@@ -1,23 +1,23 @@
-Home
+**Home**
 * [Background](https://github.com/USDAForestService/USFS-timber-permitting/wiki#background)
 * [Problem statement](https://github.com/USDAForestService/USFS-timber-permitting/wiki#problem-statement)
 * [Product vision](https://github.com/USDAForestService/USFS-timber-permitting/wiki#firewood-permitting-product-vision)
 * [Approach](https://github.com/USDAForestService/USFS-timber-permitting/wiki#approach)
 
-How we work
+**How we work**
 * [Roles](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Roles)
 * [Team practices](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Team-practices)
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
-Ongoing updates
+**Ongoing updates**
 * [Product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap)
 * [MVP pilot plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/MVP-pilot-plan)
 * [Timeline and deliverables](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Timeline-and-deliverables)
 
-Resources
+**Resources**
 * [Design reference assets](https://github.com/USDAForestService/fs-open-forest/tree/master/design-deliverables/christmas-trees)
 
-User research 
+**User research** 
 * [Field trip 1: Observing frontliners and fuelwood permit purchasers at Mount Hood](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
 * [Field trip 2: Observing LEOs in the field](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-2:-Observing-LEOs-in-the-field)
 * [Usability Test 1: Online permit buying flow and printable load tags](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Test-1:-Online-permit-buying-flow-and-printable-load-tags)
