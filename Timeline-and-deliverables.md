@@ -2,7 +2,7 @@
 
 ## December 2019
 * Conducted LEO field visit - [LEO field visit summary]() 
-* Usability tested [MVP mockups]( ) 
+* Usability tested [MVP mockups](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables) 
 
 ## November 2019
 * Conducted field visit 1 - [Field visit 1 summary](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
