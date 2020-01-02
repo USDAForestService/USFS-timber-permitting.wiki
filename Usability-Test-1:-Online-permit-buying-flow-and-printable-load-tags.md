@@ -5,8 +5,10 @@ We wanted to explore what a MVP, end-to-end online firewood permitting process c
 * How do permit purchasers feel about nailing a print-at-home permit to their load of firewood? 
 
 ## Key documents
-* Prototypes we tested
+* Prototype of an online firewood permit purchasing UI
   * [Invision link, for participants](https://gsa.invisionapp.com/share/R3VA86RNPWK)
+  * [Invision link, with annotations](https://gsa.invisionapp.com/share/H4VEDDJ6PUQ#/397192435_FS_MVP1--1-_Find_A_Forest)
+  * [Design assets](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables/online-timber-permitting-ui/2019-12--mvp-usability-test)
 * [Interview protocol](https://docs.google.com/document/d/1FCSKKF9GBlWx7-SVowEHt-5T_FLA012Ng1T5PVjiySo/edit) 
 
 ## Design hypotheses
