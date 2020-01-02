@@ -13,6 +13,7 @@
 * [Product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap)
 * [MVP pilot plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/MVP-pilot-plan)
 * [Timeline and deliverables](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Timeline-and-deliverables)
+* [Known UX Debt](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Known-UX-debt)
 
 **Resources**
 * [Design reference assets](https://github.com/USDAForestService/fs-open-forest/tree/master/design-deliverables/christmas-trees)
