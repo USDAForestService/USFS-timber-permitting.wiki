@@ -8,6 +8,7 @@
 * [Roles](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Roles)
 * [Team practices](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Team-practices)
 * [Sustainment plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Sustainment-plan)
+* [Considerations when reviewing vendor proposals](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Considerations%20when%20reviewing%20proposals.pdf)
 * [Open Forest Design System](https://github.com/18F/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 **Ongoing updates**
