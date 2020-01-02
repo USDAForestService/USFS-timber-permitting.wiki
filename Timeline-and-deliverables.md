@@ -1,5 +1,8 @@
 # Timeline and deliverables 
 
+## January 2020
+* The team paused work on 1/7/20 while we wait for the new agreement and funding to be routed and signed 
+
 ## December 2019
 * Conducted LEO field visit - [LEO field visit summary]() 
 * Usability tested [MVP mockups](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables) 
