@@ -7,9 +7,9 @@
 
 ## Key documents
 * [Research plan](https://docs.google.com/document/d/13vpHPx_dNXuE0BJBE7ztfjx8dcM1W6CiaLanvcGZ3-k/edit#heading=h.s6ec01kmiy58)
-* [Props and print outs for the field](https://drive.google.com/drive/folders/1xi8zWmlc7gP1KCR4nq3eQUHAuhrxC_vc), including...
-  * Mockup of what a forest product search could look like
-  * Mockup of what an online fuelwood permit purchase page could look like
+* [Props and print outs for the field](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables/online-timber-permitting-ui/2019-10--field-trip-mt-hood), including...
+  * [Mockup of what a forest product search could look like](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/2019-10--field-trip-mt-hood/fieldtrip1--home-search-permit-forest.pdf)
+  * [Mockup of what an online fuelwood permit purchase page could look like](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/2019-10--field-trip-mt-hood/fieldtrip1--confirm-permit-details--v2.pdf)
 * [Topline observations](https://docs.google.com/document/d/10vRxdRZ47lHz-XDguwygWlwZKQ0l9LP3lMt9b2zdoZ8/edit#heading=h.wrajb8kr9r53)
 * [Synthesis mural](https://app.mural.co/t/gsa6/m/gsa6/1573750999653/04ec926473b74566fa6d9716d0ee021562a5c127)
 
