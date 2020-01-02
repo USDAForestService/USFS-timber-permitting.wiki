@@ -1,6 +1,12 @@
 # Welcome!
 This repo contains documentation describing our collaboration with the United States Forest Service focused on timber permitting. The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
 
+ - **Sponsors** and product managers might want to check out the [sustainment plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Sustainment-plan) and the [product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap). 
+
+ - **Engineers** might want to check out our [technical considerations]() and [proposed architecture]().
+
+ - **Designers** might want to check out the [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System), [known design debt](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Known-design-debt), and [first iteration mocks and wireframes](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables).
+
 # Background
 A team from 18F partnered with the Forest Service on a Path Analysis to investigate timber contracting and permitting with a goal of making recommendations to improve functionality currently provided by legacy systems that enable the sale of timber contracts and forest product permits. Our Path Analysis resulted in recommendations that the Forest Service continue working with 18F on an E&I to de-risk an acquisition focused on fuelwood permitting as a strategic first step in their move away from legacy systems. 
 
