@@ -10,4 +10,4 @@
 
 ## Key themes
 
-## Recommendations
+## Implications for design
