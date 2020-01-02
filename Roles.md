@@ -10,7 +10,7 @@
 
 ## USFS team
 * **John Crockett**, Deputy Director for Forest Management: Executive sponsor for Forest Management
-* **Gary Church**, Assistant Director For Forest Products: 
+* **Gary Church**, Assistant Director for Forest Products: 
 * **Brian Schwind**, NRM Director: Technical sponsor for National Forest System
 * **Beth Boddiger**, National TIM Lead: Product Manager
 * **Justin Barber**, Resource Specialist (Region 3): Product Owner
