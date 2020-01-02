@@ -4,7 +4,7 @@
 * **Melissa Braxton**, product management and strategy 
 * **Mark Trammell**, research and design
 * **Christine Bath**, research and design
-* **Clint Troxely**, engineering
+* **Clint Troxel**, engineering
 * **Miatta Myers**, acquisition
 
 
