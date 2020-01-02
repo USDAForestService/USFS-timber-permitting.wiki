@@ -4,7 +4,7 @@
 * The team paused work on 1/7/20 while we wait for the new agreement and funding to be routed and signed 
 
 ## December 2019
-* Conducted LEO field visit - [LEO field visit summary]() 
+* Conducted LEO field visit - [LEO field visit summary](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-2:-Observing-LEOs-in-the-field) 
 * Usability tested [MVP mockups](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables) 
 
 ## November 2019
