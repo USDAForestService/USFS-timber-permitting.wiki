@@ -21,3 +21,5 @@
 * [Field trip 1: Observing frontliners and fuelwood permit purchasers at Mount Hood](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
 * [Field trip 2: Observing LEOs in the field](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-2:-Observing-LEOs-in-the-field)
 * [Usability Test 1: Online permit buying flow and printable load tags](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Test-1:-Online-permit-buying-flow-and-printable-load-tags)
+
+**Known UX Debt**
