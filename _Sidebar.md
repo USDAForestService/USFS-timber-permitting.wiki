@@ -19,6 +19,7 @@
 
 **Resources**
 * [Design reference assets](https://github.com/USDAForestService/fs-open-forest/tree/master/design-deliverables/christmas-trees)
+* [First iteration mocks and wireframes](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables)
 
 **User research** 
 * [Field trip 1: Observing frontliners and fuelwood permit purchasers at Mount Hood](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood)
