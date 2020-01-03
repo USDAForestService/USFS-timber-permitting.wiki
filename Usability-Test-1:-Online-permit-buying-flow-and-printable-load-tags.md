@@ -80,22 +80,22 @@ Some terms like “harvesting” were seen as Forest Service jargon and not comm
 
 ## Recommendations
 ### Organization
-Be clear early in the process about who the permit covers. On forests where the permit is tied to the human—not the vehicle—state that explicitly.
+* Be clear early in the process about who the permit covers. On forests where the permit is tied to the human—not the vehicle—state that explicitly.
 
-Reorganize the permitting flow to avoid repetition where possible.
+* Reorganize the permitting flow to avoid repetition where possible.
 
-Right before “Continue to checkout”, state the final cost and explain what happens during the the Pay.gov round trip.
+* Right before “Continue to checkout”, state the final cost and explain what happens during the the Pay.gov round trip.
 
-State all the load tag affixing gear (marker, nail, hammer, clear bag) in the “What you need” section.
+* State all the load tag affixing gear (marker, nail, hammer, clear bag) in the “What you need” section.
 
-Make the later steps shorter than the earlier ones so the process feels like it is speeding up toward the end.
+* Make the later steps shorter than the earlier ones so the process feels like it is speeding up toward the end.
 
 ### Readability
-Write all conditions and instructions in plain language.
+* Write all conditions and instructions in plain language.
 
-Break up big chunks of conditions with examples or explanatory images (e.g., photographs of restricted species, paint used to mark timber sales, and an affixed load tag).
+* Break up big chunks of conditions with examples or explanatory images (e.g., photographs of restricted species, paint used to mark timber sales, and an affixed load tag).
 
 ### Printing
-State up front the need for a printer.
+* State up front the need for a printer.
 
-Reduce the amount of paper needed for load tags by either putting more than one tag per piece of paper or a variable load tag harvest amount (i.e., printing ¼-cord, ½-cord, or 1-cord tags).
+* Reduce the amount of paper needed for load tags by either putting more than one tag per piece of paper or a variable load tag harvest amount (i.e., printing ¼-cord, ½-cord, or 1-cord tags).
