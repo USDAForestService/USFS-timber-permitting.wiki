@@ -1,27 +1,41 @@
 There are parts of this project that we know will need additional attention in the future. 
 
-## Template
-### The problem / goal
-### What we've done 
+# For MVP
 
-## Guiding users through login.gov identity proofing
+## Identity verification
 
 ### The problem
-Frontliners verify users' identity when they go through the firewood permit purchase process. The team has explored login.gov for handling identity verification online. To verifiy identity on login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
+Frontliners are required to verify users' identity when they purchase a firewood permit. The team has explored login.gov for handling identity verification online, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity on login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
 
-The login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. If we use login.gov, we'll want to:
+Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming we use login.gov, we'll want to:
 
 * Communicate that login.gov is a trusted government resource that is used by the Forest Service
 * Prepare users to see login.gov during their firewood purchasing journey
 * Set the appropriate expectations with users when they start the login.gov authentication and identity proofing process
 
 ### What we've done so far
-* We learned more about what the account authorization and identity proofing flow looks like on login.gov.
-* We looked at how other login.gov partners introduce login.gov, and saw divergent approaches. Some mentioned login.gov by name, while others gave no indication that the user would go to a different website.
-* We experimented with different button styles that would preview login.gov branding before users are redirected to a new website.
+* Learned more about what the account authorization and identity proofing flow looks like on login.gov.
+* [Looked at how other login.gov partners introduce login.gov](https://app.mural.co/t/gsa6/m/gsa6/1576856402736/51bd7ea20e81b6a87e698a91e27cb342bb425064), and saw divergent approaches. Some mentioned login.gov by name, while others gave no indication that the user would go to a different website.
+* [Experimented with different button styles that preview login.gov branding](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/logingov-intro/FS%20MVP1--login.gov-preview-buttons.jpg) before users are redirected to a new website. 
+* [Investigated other identity proofing companies](https://github.com/USDAForestService/USFS-timber-permitting/issues/81) 
 
-## Printable load tag instructions
+## Printable load tag iterations
+### The problem
+Firewood load tags are an essential tool for law enforcement officers (LEOs) in many national forests. They signal to LEOs that a driver has purchased a permit and help prevent unnecessary traffic stops. In a future where firewood permits are purchased online, we investigated how a printable load tag could operate. 
 
-## Printable load tag patterns
+A printable load tag would require permit purchasers learn how to tag their loads in a new way and for LEOs to recognize a valid printable load tag. 
 
-## Interactive cutting maps
+### What we've done so far
+* Investigated which forests require load tags and which do not
+* Ran an initial usability test and learned that we need clearer instructions on what permit purchasers need to attach the tag to their load.
+* Asked FS LEOs and legal staff for feedback
+* Started to investigate high contrast pattern tiles that could signal a valid permit to LEOs from a distance. This would need to be tested under real world scenarios (can it be identified on the back of a moving vehicle) and design specs would then be needed to develop a library of tiles to provide enough distinct patterns for different forests and years. 
+
+# For future states
+
+## Interactive firewood cutting maps
+_This is slated for release 3_
+
+### The problem
+
+### What we've done so far
