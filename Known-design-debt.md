@@ -7,7 +7,7 @@ There are parts of this project that we know will need additional attention in t
 ### The problem
 Frontliners are required to verify users' identity when they purchase a firewood permit. The team has explored login.gov for handling identity verification online, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity on login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
 
-Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming we use login.gov, we'll want to:
+Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming an online firewood permitting site uses login.gov, it would need to:
 
 * Communicate that login.gov is a trusted government resource that is used by the Forest Service
 * Prepare users to see login.gov during their firewood purchasing journey
@@ -19,16 +19,19 @@ Currently, the login.gov process looks and feels different from Open Forest, and
 * [Experimented with different button styles that preview login.gov branding](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/logingov-intro/FS%20MVP1--login.gov-preview-buttons.jpg) before users are redirected to a new website. 
 * [Investigated other identity proofing companies](https://github.com/USDAForestService/USFS-timber-permitting/issues/81) 
 
-## Printable load tag iterations
+## Printable load tag design
 ### The problem
 Firewood load tags are an essential tool for law enforcement officers (LEOs) in many national forests. They signal to LEOs that a driver has purchased a permit and help prevent unnecessary traffic stops. In a future where firewood permits are purchased online, we investigated how a printable load tag could operate. 
 
-A printable load tag would require permit purchasers learn how to tag their loads in a new way and for LEOs to recognize a valid printable load tag. 
+A printable load tag would require permit purchasers learn how to tag their loads in a new way and for LEOs to recognize a valid printable load tag. It would need to:
+* Be enforceable by LEOs.
+* Provide clear, reasonable instructions that give permit purchasers the information they need to fill out and attach the tag to their load properly.
+* Incorporate fraud prevention methods into the tag's design and delivery that make it difficult to copy. 
 
 ### What we've done so far
 * Investigated which forests require load tags and which do not
-* Ran an initial usability test and learned that we need clearer instructions on what permit purchasers need to attach the tag to their load.
-* Asked FS LEOs and legal staff for feedback
+* Designed an initial printable load tag and tested it with users. We learned that we need clearer instructions on what permit purchasers need to attach the tag to their load. We also got useful feedback from 18F designers on how to make the load tag and instructions clearer.
+* Asked FS LEOs and legal staff for feedback on our initial printable load tag design.
 * Started to investigate high contrast pattern tiles that could signal a valid permit to LEOs from a distance. This would need to be tested under real world scenarios (can it be identified on the back of a moving vehicle) and design specs would then be needed to develop a library of tiles to provide enough distinct patterns for different forests and years. 
 
 # For future states
