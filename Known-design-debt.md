@@ -29,9 +29,9 @@ A printable load tag would require permit purchasers learn how to tag their load
 * Incorporate fraud prevention methods into the tag's design and delivery that make it difficult to copy. 
 
 ### What we've done so far
-* Investigated which forests require load tags and which do not
+* [Investigated which forests require load tags, and which do not.](https://github.com/USDAForestService/USFS-timber-permitting/issues/49)
 * Designed an initial printable load tag and tested it with users. We learned that we need clearer instructions on what permit purchasers need to attach the tag to their load. We also got useful feedback from 18F designers on how to make the load tag and instructions clearer.
-* Asked FS LEOs and legal staff for feedback on our initial printable load tag design.
+* [Got feedback from FS LEOs and legal staff for on our initial printable load tag design](https://github.com/USDAForestService/USFS-timber-permitting/issues/78)
 * Started to investigate high contrast pattern tiles that could signal a valid permit to LEOs from a distance. This would need to be tested under real world scenarios (can it be identified on the back of a moving vehicle) and design specs would then be needed to develop a library of tiles to provide enough distinct patterns for different forests and years. 
 
 # For future states
