@@ -12,7 +12,7 @@
 * [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
 ** Technical information**
-* Technical considerations
+* [Technical considerations](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Technical-considerations)
 * Proposed architecture
 
 **Ongoing updates**
