@@ -62,6 +62,38 @@ Some forests had species/diameter restrictions and knowledgeable participants ex
 
 Permits have a decreasing purchase value as the year goes on (i.e. a permit bought in December often can only be used for a month).
 
+#### Equipment you'll need
+This section could act as a checklist of things you'll need to bring with you. A starter list may include:
+* A vehicle that you can haul wood in, like a truck or a trailer.
+* A chainsaw (including requirements like spark arrestors, etc) 
+* Your permit
+* Your tags
+* Cutting map
+* Info sheet
+* A nail and hammer, or staple gun, to affix the load tag to your load
+* A pen to fill our your product quality report
+
+If you have print-out tags,
+* A marker to fill out your tag
+* A zip-top bag to put your completed tag inside
+
+#### What to expect
+This section could be used to describe that firewood gathering is a laborious process, and people often do it in a group. This area could also set expectations on the number of trips they may need to take to collect their full permitted amount.
+
+##### How many tags do you need?
+This section can explain how to measure the load for a certain vehicle size, and how many tags they should use.
+
+#### Using your firewood
+Some forests provide guidance on storing and "seasoning" wood. That guidance could live here. This could be important information for users who rely on firewood for heat. However, it would be interesting to know where users currently get this information.
+
+#### How to plan your trip
+This section may evolve as more research is done. But our current thinking is this section can provide guidance on how to plan your trip. Possible conditions include:
+* Don't rely on GPS (also on xmas tree permits)
+* Tell a friend where you are going (also on xmas tree permits)
+* Check the weather and fire prevention level
+* Check the map and the latest timber sales to make sure where you are planning to go is open for firewood cutting
+* Make sure you have what you need (see equipment link)
+
 ### Personal information
 Some participants expected to enter vehicle information. Consider explaining that the permit is tied to the human, not the vehicle.
 
