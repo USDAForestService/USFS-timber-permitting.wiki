@@ -58,7 +58,7 @@ Some participants expected to see all the permits available, including free use 
 ### Permit conditions
 One participant, a Forest Service employee, mentioned firewood harvesters taking wood from decks because they had seen wood sitting in the same place "for years" not understanding that the wood is being removed and replenished by legal operators of a timber sale.
 
-Some forests had species/diameter restrictions and knowledgeable participants expected to see them. Some forests sell firewood permits by ccf instead of cords.
+Some forests had species/diameter restrictions and knowledgeable participants expected to see them. Some forests sell firewood permits by ccf instead of cords. Is CCF a widely-used USFS firewood measure? Do permittees think about it in that way?
 
 Permits have a decreasing purchase value as the year goes on (i.e. a permit bought in December often can only be used for a month).
 
@@ -99,12 +99,16 @@ Some participants expected to enter vehicle information. Consider explaining tha
 
 One participant expected to not have to reenter personal information during payment since it was entered earlier. (We didn't dig into the payment process; the participant came up with that alone.)
 
+Email capture and storage could be a possible opportunity to notify people about changes. This could especially help permittees in forests that don’t have info sheets.
+
 ### Self-printed load tags
 Some participants mentioned wanting more tags per piece saying it'd be a lot of paper to even just hit the cord minimums.
 
 The tools needed for validating and applying self-printed load tags to the load were often missed. Load tag affixing gear (marker, nail, hammer, bag) was expected in the “what you need” section.
 
 ### Login.gov and Pay.gov
+[Note: The team is continuing to evaluate login.gov as a tool to verify permit purchasers' identity. For the purposes of this short usability test, we showed the login.gov starter screen and discussed what they expected to happen.]
+
 They expect information entered during authentication (e.g. name, address) to be pre-populated when they come back.
 
 For our last participant, we experimented with a "secured by login.gov" footnote to the "Buy a firewood permit" button to smooth the way to the login.gov process. We did not observe a noticeable difference with that participant. More testing is needed on how users perceive the relationship between login.gov and the USFS.
