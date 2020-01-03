@@ -17,7 +17,7 @@ Currently, the login.gov process looks and feels different from Open Forest, and
 * Learned more about what the account authorization and identity proofing flow looks like on login.gov.
 * [Looked at how other login.gov partners introduce login.gov](https://app.mural.co/t/gsa6/m/gsa6/1576856402736/51bd7ea20e81b6a87e698a91e27cb342bb425064), and saw divergent approaches. Some mentioned login.gov by name, while others gave no indication that the user would go to a different website.
 * [Experimented with different button styles that preview login.gov branding](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/logingov-intro/FS%20MVP1--login.gov-preview-buttons.jpg) before users are redirected to a new website. 
-* [Investigated other identity proofing companies](https://github.com/USDAForestService/USFS-timber-permitting/issues/81) 
+* [Investigated other identity proofing companies](https://docs.google.com/spreadsheets/d/1PcHE83oxaQkCO_pSmyiUkiILsUsF_vJrGrl_MUksuug/edit#gid=0) 
 
 ## Printable load tag design
 ### The problem
