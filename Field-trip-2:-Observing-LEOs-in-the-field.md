@@ -1,9 +1,28 @@
 ## Goal of this trip
+We were attempting to observe law enforcement officers (LEOs) in two types of forests for our second visit:
+* a forest that was part of the Xmas tree pilot, issues fuelwood permits, and doesn’t use load tags. That was the Flathead.
+* a forest that is moving from physically tagging every Xmas tree to having some Xmas tree purchases use a print-at-home dashboard permit. That was the Mt. Baker-Snoqualmie.
 
 ## Key documents
 [Flathead National Forest Firewood Cutting Guide](https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd576333.pdf)
 
-## Design hypotheses
+## Research questions
+### Xmas tree pilot; no load tag
+* How do LEOs enforce firewood cutting compliance in areas that don’t require load tags? 
+  * Are there opportunities to extend this way of working to other regions to enable a tag-less firewood permitting system?
+* What do we need to consider in designing a user-generated permit that LEOs can validate without having to make a traffic stop?
+
+### Open Forest now; load tag forest
+How has the transition from load tags to print-at-home permits impacted Christmas tree enforcement?
+
+* What are the implications for a similar program for firewood enforcement?
+* What kinds of fraud do they see with fuelwood permitting? 
+  * What are common fraud scenarios? What’s the context? 
+* What opportunities are there to limit/reduce this fraud? 
+* How might a self-generated fuelwood permit impact LEOs’ work? 
+  * What is the hierarchy of information on a print at home permit?
+  * How might permit holders display/show print-at-home permits to support LEOs in their enforcement/compliance role?
+* What might we need to consider in rolling out a new permit option (i.e., socialization and training for LEOs)
 
 ## Research participants and logistics
 Five law enforcement officers cover more than five million acres of federal land that includes the Flathead, Kootenai, Bob Marshall Wilderness, and a quarter of the Lolo. We spoke with four of them about enforcement needs and interactions with the public, rode along during a patrol, and observed a forest products checkpoint. We also spoke with Flathead frontliners, supervisors, and a permit vendor.
