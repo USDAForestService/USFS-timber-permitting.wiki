@@ -38,7 +38,7 @@ A printable load tag would require permit purchasers learn how to tag their load
 # For future states
 ## Forest and permit selection
 ### The problem
-Open Forest has experimented with adding more permit types to its platform, including [Christmas trees](https://openforest.fs.usda.gov/christmas-trees/forests), [special use permits](https://openforest.fs.usda.gov/mbs) and firewood permits, which was the focus of this project. With more permits becoming available online, we questioned if there would be a future where users could find and buy many kinds of USFS permits online on one site.
+Open Forest has experimented with adding more permit types to its platform, including [Christmas trees](https://openforest.fs.usda.gov/christmas-trees/forests), [special use permits](https://openforest.fs.usda.gov/mbs) and firewood permits, which was the focus of this project. With more permits becoming available online, we questioned if there would be a future where users could find and buy many kinds of USFS permits online from one website.
 
 A few questions that need more investigation:
 * What sort of permits would users expect from such a site and how does that align with how the forest service categorizes permit types? Would it be...
@@ -56,5 +56,13 @@ A few questions that need more investigation:
 _This is slated for release 3_
 
 ### The problem
+Members of the public often ask frontliners if they are allowed to cut in a specific area when purchasing their permits. [Many firewood permit purchasers who we met during our Mt. Hood field trip](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-1:-Observing-frontliners-and-fuelwood-permit-purchasers-at-Mount-Hood) came to a Forest Service office asking if a specific area where they had seen a downed tree was cleared for firewood cutting. Often, they asked for the frontliner's help to locate a location on a paper map and determine if they could cut there.
+
+Providing online, interactive firewood cutting maps could help permit purchasers lookup locations more easily than printed maps. They could also help communicate conditions that change throughout the year that affect an area's cutting status, like research restrictions, timber sales or fire prevention levels. 
+
+A few questions that need more investigation:
+* What sort of maps does the Forest Service currently provide online? How are they maintained?
+* How would users want to "place" themselves within a map of a forest? Would they use road numbers, landmarks, coordinates or other methods to navigate the map?
 
 ### What we've done so far
+* [We did some exploratory sketches of what it could look like to look up a location on an online firewood cutting map.](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables/online-timber-permitting-ui/map-lookup) This was descoped from MVP and has not yet been tested with users. 
