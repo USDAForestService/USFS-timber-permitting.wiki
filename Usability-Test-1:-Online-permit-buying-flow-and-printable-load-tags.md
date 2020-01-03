@@ -11,6 +11,15 @@ We wanted to explore what a MVP, end-to-end online firewood permitting process c
   * [Design assets](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables/online-timber-permitting-ui/2019-12--mvp-usability-test)
 * [Interview protocol](https://docs.google.com/document/d/1FCSKKF9GBlWx7-SVowEHt-5T_FLA012Ng1T5PVjiySo/edit) 
 
+### About the prototype
+This prototype assumes a future where users can find and buy many kinds of USFS permits online. The current open forest site provides only Christmas tree permits.
+
+It is still to be decided which permits would be available on such a site and how users would come to such a site. Here are a few possible scenarios: 
+
+1. Users can access information on all forest product permit types (free use and charge permits) for ALL forests. Some forests would be able to sell certain permits online, others may stop at informational pages. 
+1. Users can access all forest product permit information (Christmas trees, mushrooms, firewood, etc) for ALL forests. Some forests would be able to sell certain permits online, others may stop at informational pages. 
+1. Users can access participating forest products (Christmas trees, firewood) for participating forests.
+
 ## Design hypotheses
 ### Parity with Christmas tree permits
 Going into this design round, we wanted to explore if the basic flow of Christmas tree permitting would work for firewood permits. We used the Christmas tree task flow as a base and added adjustments as needed to account for the unique compliance and program needs of firewood programs.
@@ -33,6 +42,13 @@ We had three no-shows that we’re chalking up to the holidays. Four participant
 Displaying big blocks of text lulled some. Important conditions and load tag concepts (including the need for a marker and zip-top bag) were lost. Consider breaking up groups of conditions with introductory or explanatory images.
 
 The progress bar at the top slows considerably (i.e. purchasers are on “permit details” for at least four pages) when used to describe the current process. We should keep an eye on this as the flow evolves and ensure the process feels like it’s speeding up as it progresses.
+
+#### On breadcrumbs
+* When do breadcrumbs and progress bar become the same thing? Do we need both?
+* Should the progress bar be more about the time of each section? When should it start?
+
+### U.S. map
+There have been discussions about previewing where forests are on a map after a user selects a forest. This could help users see if they are selecting the correct forest. This could be particularly useful if the site is searching lots of forests across the country. This could also be helpful for a pilot to easily know if you are looking in the right pilot area (e.g., if I'm in FL but all map points are in WY, I may opt out).
 
 ### Forest and permit selection
 One participant expected the forest and permit selection to both happen on the same first page.
@@ -59,6 +75,8 @@ The tools needed for validating and applying self-printed load tags to the load 
 ### Login.gov and Pay.gov
 They expect information entered during authentication (e.g. name, address) to be pre-populated when they come back.
 
+For our last participant, we experimented with a "secured by login.gov" footnote to the "Buy a firewood permit" button to smooth the way to the login.gov process. We did not observe a noticeable difference with that participant. More testing is needed on how users perceive the relationship between login.gov and the USFS.
+
 There was surprise that Pay.gov allows ACH transfers. We may want to explain the Pay.gov roundtrip before it happens.
 
 [Note: We also learned about login.gov's ability to pass info to other parts of the app. We still need to understand how folks will feel about the ROI of going through the Login.gov steps. A next step may be to test the actual authentication/verification flow and the fact that info gathered during that step will carry through to pay.gov and also be printed on the permit so that folks will only enter their info once.]
@@ -82,7 +100,11 @@ Some terms like “harvesting” were seen as Forest Service jargon and not comm
 ### Organization
 * Be clear early in the process about who the permit covers. On forests where the permit is tied to the human—not the vehicle—state that explicitly.
 
+* Depending on the size and scope of the list of forests, this may do better as a type-ahead search, perhaps one that would let you match by name, or search by proximity to cities or zip codes.
+
 * Reorganize the permitting flow to avoid repetition where possible.
+
+* If no permits are available at the time, alternative language would be: "Firewood season has ended. Season reopens Jan 1, 2020." with the button being dark gray instead of green.
 
 * Right before “Continue to checkout”, state the final cost and explain what happens during the the Pay.gov round trip.
 
@@ -94,6 +116,8 @@ Some terms like “harvesting” were seen as Forest Service jargon and not comm
 * Write all conditions and instructions in plain language.
 
 * Break up big chunks of conditions with examples or explanatory images (e.g., photographs of restricted species, paint used to mark timber sales, and an affixed load tag).
+
+* In the description of cost, in-page link "(number) cords of wood" to the "measuring your load" section with details on what a cord is.
 
 ### Printing
 * State up front the need for a printer.
