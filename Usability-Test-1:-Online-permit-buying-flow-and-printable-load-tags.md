@@ -135,27 +135,22 @@ Some terms like “harvesting” were seen as Forest Service jargon and not comm
 ## Recommendations
 ### Organization
 * Be clear early in the process about who the permit covers. On forests where the permit is tied to the human—not the vehicle—state that explicitly.
-
 * Depending on the size and scope of the list of forests, this may do better as a type-ahead search, perhaps one that would let you match by name, or search by proximity to cities or zip codes.
-
 * Reorganize the permitting flow to avoid repetition where possible.
-
 * If no permits are available at the time, alternative language would be: "Firewood season has ended. Season reopens Jan 1, 2020." with the button being dark gray instead of green.
-
 * Right before “Continue to checkout”, state the final cost and explain what happens during the the Pay.gov round trip.
-
 * State all the load tag affixing gear (marker, nail, hammer, clear bag) in the “What you need” section.
-
 * Make the later steps shorter than the earlier ones so the process feels like it is speeding up toward the end.
 
 ### Readability
 * Write all conditions and instructions in plain language.
-
 * Break up big chunks of conditions with examples or explanatory images (e.g., photographs of restricted species, paint used to mark timber sales, and an affixed load tag).
-
 * In the description of cost, in-page link "(number) cords of wood" to the "measuring your load" section with details on what a cord is.
 
-### Printing
+### Printing load tags
 * State up front the need for a printer.
-
 * Reduce the amount of paper needed for load tags by either putting more than one tag per piece of paper or a variable load tag harvest amount (i.e., printing ¼-cord, ½-cord, or 1-cord tags).
+* Provide explanation of why this document exists and why it is important. (Perhaps Woodsy or Smokey could help? Probably Smokey given firewood context?)
+* Swap month and date.
+* Should the "face outward" quadrant have a note on it that this is the section to display outward?
+* Consider forest elements for patterns
