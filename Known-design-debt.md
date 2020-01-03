@@ -34,7 +34,23 @@ A printable load tag would require permit purchasers learn how to tag their load
 * [Got feedback from FS LEOs and legal staff for on our initial printable load tag design](https://docs.google.com/document/d/1vz6A0pETZShtSnbMCgWyILFdJZVkYlZb5caZFQ45gHE/edit?folder=1OlKHs8CMYMtryyLuij2pFpcm1fu1aqaD#heading=h.h4gb2cawjsha)
 * Started to investigate high contrast pattern tiles that could signal a valid permit to LEOs from a distance. This would need to be tested under real world scenarios (is it identifiable on the back of a moving vehicle) and design specs would then be needed to develop a library of tiles to provide enough distinct patterns for different forests and years. 
 
+
 # For future states
+## Forest and permit selection
+### The problem
+Open Forest has experimented with adding more permit types to its platform, including [Christmas trees](https://openforest.fs.usda.gov/christmas-trees/forests), [special use permits](https://openforest.fs.usda.gov/mbs) and firewood permits, which was the focus of this project. With more permits becoming available online, we questioned if there would be a future where users could find and buy many kinds of USFS permits online on one site.
+
+A few questions that need more investigation:
+* What sort of permits would users expect from such a site and how does that align with how the forest service categorizes permit types? Would it be...
+  * Information on all forest product permit types (free use and charge permits)?
+  * Information on all noncommercial forest product permit types? (aka, permits to collect items for personal use, rather than resale)
+  * Information for only the permit types that are available online?
+* How many forests would be included on such a site? Could users look up permit information for any forest, forests within a specific region or only pilot forests?
+
+### What we've done so far
+* Talked with frontliners and permit purchasers about if folks purchased many kinds of permits. [In our topline from the Mt. Hood trip](https://docs.google.com/document/d/10vRxdRZ47lHz-XDguwygWlwZKQ0l9LP3lMt9b2zdoZ8/edit#heading=h.wrajb8kr9r53), we heard that members of the public often don't know what forest products they can collect and what requires a permit.
+* Sketched ideas for what a forest product permit search could look like. We did [one version when we visited Mt. Hood](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/2019-10--field-trip-mt-hood/fieldtrip1--home-search-permit-forest.pdf), and [one while testing an initial online firewood permit MVP](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/2019-12--mvp-usability-test/FS%20Timber%20MVP1--all-screens.pdf). 
+
 
 ## Interactive firewood cutting maps
 _This is slated for release 3_
