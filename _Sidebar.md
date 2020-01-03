@@ -11,6 +11,10 @@
 * [Considerations when reviewing vendor proposals](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Considerations%20when%20reviewing%20proposals.pdf)
 * [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 
+** Technical information**
+* Technical considerations
+* Proposed architecture
+
 **Ongoing updates**
 * [Product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap)
 * [MVP pilot plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/MVP-pilot-plan)
