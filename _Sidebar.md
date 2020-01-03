@@ -11,6 +11,7 @@
 * [Considerations when reviewing vendor proposals](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Considerations%20when%20reviewing%20proposals.pdf)
 * [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System)
 * [Accessibility checklist](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Accessibility-checklist)
+* [Usability Test Quality Heuristics](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Test-Quality-Heuristics)
 
 **Technical information**
 * [Technical considerations](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Technical-considerations)
