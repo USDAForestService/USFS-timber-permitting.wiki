@@ -66,7 +66,7 @@ It is important to LEOs that self generated permits look uniform. A “write you
 #### Fuelwood is becoming harder to harvest and it is harder to catch violators.
 LEOs and FPOs report more trees are being girdled — the act of chainsawing a band around the tree down into its cambium layer (the growing part of the trunk) with the intent to kill the tree and harvest it the next year.
 
-More firewood comes out of the forest after burns, but that's rare now and is driving more cutting of green trees. Even with those burns, the Flathead has few decks ("easy pickings") available to fuelwood permittees. They try to sell any decks created from exercises like fuel breaks.
+More firewood comes out of the forest after burns, but that's rare now and is driving more green tree cutting. Even with those burns, the Flathead has few decks ("easy pickings") available to fuelwood permittees. They try to sell any decks created from exercises like fuel breaks.
 
 The Flathead has had to set aside a special prohibition period for Larch given they lose their needles in the winter and spring and appear dead. LEOs described permittees having difficulty identifying Larch or remembering the special period. (See the Flathead's 2018 Firewood Cutting Guide for more.)
 
@@ -80,8 +80,7 @@ Having vehicle information is not very useful in the firewood context, and LEOs 
 
 Permittees on the Flathead often use a different vehicle to harvest firewood than the one they're in to purchase the permit. This happens so often, the Flathead no longer records vehicle information on the permit.
 
-License plate numbers are helpful for mushroom permits, because mushroom hunters leave their parked cars for hours at a time and hike far from their vehicles. LEOs who see these vehicles will look at a paper list of mushroom permittees (frontliners print these lists for them from TIM) to see if the vehicle belongs to a mushroom permit holder to determine whether they should be concerned for the owner’s safety--if the vehicle’s owner has a mushroom permit, they will not be concerned, since leaving the vehicle far away for long hours is typical for mushrooming trips.
-Firewood is very different: wood harvesters stay near their vehicles to load them and LEOs always know where they are because they’re operating loud chainsaws.
+License plate numbers are helpful for mushroom permits, because mushroom hunters leave their parked cars for hours at a time and hike far from their vehicles. LEOs who see these vehicles will look at a paper list of mushroom permittees (frontliners print these lists for them from TIM) to see if the vehicle belongs to a mushroom permit holder to determine whether they should be concerned for the owner’s safety--if the vehicle’s owner has a mushroom permit, they will not be concerned, since leaving the vehicle far away for long hours is typical for mushrooming trips. Firewood is very different — wood harvesters stay near their vehicles to load them and LEOs always know where they are because they’re operating loud chainsaws.
 
 ### Print-at-home permits/tags
 People have a lot of “junk” on their dashboards, which makes it difficult to discern the print at home Christmas tree permit unless the vehicle is parked. On MBS, LEOs feel that the print-at-home permit has removed their ability to make a stop for the reason that they don’t see a load tag, since the permit could be inside the vehicle. 
@@ -113,9 +112,15 @@ There is no current means to correlate permit purchases and amounts across vendo
 1. Goes into Central Office and links to till
 
 ### TIM
-Frontliners reported and we observed TIM slowness/outages hindering their work and that there was no pattern to the slowness, so it’s not possible to schedule around it.
+Frontliners reported and we observed TIM slowness/outages hindering their work. There was no pattern to the slowness, so it’s not possible to schedule around it.
 
 ## Implications for design
-A write-your-own load tag would likely cause enforcement issues. Consider self-print.
-
-Consider varying the visual presentation of tags on forests adjacent to one another.
+* Load validation "needs to be big" and display both the validation date and quantity of forest products.
+* An online permitting system would provide a more consistent medium for communicating safety and legal requirements than the current vendor network.
+* Be specific in explaining if, for each forest, the permit is tied to the vehicle, permittee, or vehicle and permittee.
+* Clearly describe restricted species and what they look like during different seasons.
+* Differences in harvesting processes between timber and mushrooms will likely require designing different tags.
+* A lack of data connectivity in many parts of forests prevents a system that requires validation code generation at the time of harvest.
+* Design solution should be tested with forest protection officers given increasing LEO reliance on them.
+* A write-your-own load tag would likely cause enforcement issues. Consider self-print.
+* Consider varying the visual presentation of tags on forests adjacent to one another.
