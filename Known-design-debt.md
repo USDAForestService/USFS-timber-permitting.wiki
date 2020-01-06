@@ -5,7 +5,7 @@ There are parts of this project that we know will need additional attention in t
 ## Identity verification
 
 ### The problem
-Frontliners must verify users' identity when they purchase a firewood permit. The team explored using login.gov for handling identity verification online, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity with login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
+Frontliners must verify users' identity when they purchase a firewood permit. The team explored using login.gov to handle online identity verification, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity with login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
 
 Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming an online firewood permitting site uses login.gov, it would need to:
 
@@ -21,9 +21,9 @@ Currently, the login.gov process looks and feels different from Open Forest, and
 
 ## Printable load tag design
 ### The problem
-Firewood load tags are an essential tool for law enforcement officers (LEOs) in many national forests. They signal to LEOs that a driver has purchased a permit and help prevent unnecessary traffic stops. In a future where firewood permits are purchased online, we investigated how a printable load tag could operate. 
+Law enforcement officers (LEOs) use load tags to enforce regulations in many national forests. Load tags signal to LEOs that the driver purchased a permit and help prevent unnecessary traffic stops. In a future where firewood permits are purchased online, we investigated how a printable load tag could operate. 
 
-A printable load tag would require permit purchasers learn how to tag their loads in a new way and for LEOs to recognize a valid printable load tag. It would need to:
+If load tags were printable, permit purchasers would need to learn how to tag their loads in a new way and LEOs would need to learn how to recognize valid printable load tags. These load tags would need to:
 * Be enforceable by LEOs.
 * Provide clear, reasonable instructions that give permit purchasers the information they need to fill out and attach the tag to their load properly.
 * Incorporate fraud prevention methods into the tag's design and delivery that make it difficult to copy. 
