@@ -1,4 +1,5 @@
 # Online firewood permitting product roadmap
+This is a high-level overview. A more detailed roadmap can be found [here](https://app.mural.co/t/gsa6/m/gsa6/1574795838733/88a9a64a16c1c75595f59c2227cbcc6534caf34a). As with all agile product roadmaps, this is subject to change. The team revisits and adjusts the roadmap every month. 
 
 ## Product Vision
 Firewood permitting vision:
