@@ -6,13 +6,13 @@ Everyone who works on government websites, including designers, content strategi
 
 ## What to check for
 ### Critical
-* Site is keyboard accessible. All interactions should be accessed with a keyboard
-* Site is free of keyboard traps. The keyboard focus is never trapped in a loop
-* All form inputs have explicit labels
-* All relevant images use an img tag
-* All images have alt attributes
-* Multimedia is tagged. All multimedia has appropriate captioning and audio description
-* Text has sufficient color contrast. All text has a contrast ratio of 4.5:1 with the background
+* [Site is keyboard accessible.](https://accessibility.18f.gov/keyboard/) All interactions should be accessed with a keyboard
+* [Site is free of keyboard traps.](https://accessibility.18f.gov/keyboard/#keyboard-trap) The keyboard focus is never trapped in a loop
+* [All `form` inputs have explicit labels.](https://accessibility.18f.gov/forms/)
+* [All relevant images use an `img` tag.](https://accessibility.18f.gov/images/)
+* [All images have `alt` attributes.](https://accessibility.18f.gov/images/)
+* [Multimedia is tagged.](https://accessibility.18f.gov/multimedia/) All multimedia has appropriate captioning and audio description
+* [Text has sufficient color contrast.](https://accessibility.18f.gov/color/) All text has a contrast ratio of 4.5:1 with the background
 
 ## Tools for testing
 
@@ -20,3 +20,4 @@ Everyone who works on government websites, including designers, content strategi
 * [18F Accessibility Guide](https://accessibility.18f.gov/)
 * [Accessibility for Teams](https://accessibility.digital.gov/)
 * [Microsoft Inclusive Design](https://www.microsoft.com/design/inclusive/), particularly the [Inclusive Design Toolkit](https://download.microsoft.com/download/b/0/d/b0d4bf87-09ce-4417-8f28-d60703d672ed/inclusive_toolkit_manual_final.pdf)
+* [WebAIM color contrast checker](https://webaim.org/resources/contrastchecker/)
