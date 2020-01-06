@@ -42,7 +42,7 @@ Failing one of these checks will cause problems or frustration for a small numbe
 * [Are your touch targets large enough and easy to reach?](https://accessibility.digital.gov/ux/touch-targets/)
 * [Can you understand key information and perform critical tasks on a mobile device?](https://accessibility.digital.gov/visual-design/mobile/)
 
-## Automated testing
+### Automated testing
 There are many tools that can be automated in your Continuous Integration setup to help test for accessibility.
 [https://accessibility.18f.gov/tools/](https://accessibility.18f.gov/tools/) is a good place to start learning about these tools. [Pa11y](https://pa11y.org/) and [Lighthouse](https://developers.google.com/web/tools/lighthouse) are two common and useful tools. 
 
