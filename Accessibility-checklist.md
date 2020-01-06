@@ -1,4 +1,4 @@
-What we can see, hear, say, and touch affects how we interact with technology. And these abilities are not static; they can be impaired situationally, temporarily, or permanently. This diversity means that there is never a "normal" experience or user, and that technology needs to be accessible to people with varying levels of ability.
+What we can see, hear, say, and touch affects how we interact with technology. And these abilities are not static; they can be impaired situationally, temporarily, or permanently. This diversity means there isn't a "normal" experience or user, and that technology needs to be accessible to people with varying levels of ability.
 
 Everyone who works on government websites, including researchers, visual designers, content strategists, developers and project managers, has a hand in making public resources more accessible to the public. By law federal websites need to be [Section 508](https://www.section508.gov/) compliant, which follows the [W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level AA)](https://www.w3.org/WAI/WCAG20/quickref/). 
 
