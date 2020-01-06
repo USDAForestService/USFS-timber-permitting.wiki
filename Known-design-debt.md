@@ -5,7 +5,7 @@ There are parts of this project that we know will need additional attention in t
 ## Identity verification
 
 ### The problem
-Frontliners are required to verify users' identity when they purchase a firewood permit. The team has explored login.gov for handling identity verification online, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity on login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
+Frontliners must verify users' identity when they purchase a firewood permit. The team explored using login.gov for handling identity verification online, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity with login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
 
 Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming an online firewood permitting site uses login.gov, it would need to:
 
