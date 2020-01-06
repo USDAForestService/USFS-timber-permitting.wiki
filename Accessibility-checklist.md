@@ -1,9 +1,11 @@
 What we can see, hear, say, and touch affects how we interact with technology. Our ability to interact in certain ways can be impaired situationally, temporarily, or permanently. This diversity means that there is never a "normal" experience or user, and that technology needs to be accessible to people with varying levels of ability.
 
-Everyone who works on government websites, including designers, content strategists, developers and project managers, has a hand in making public resources more accessible to the public. By law federal websites need to be [Section 508](https://www.section508.gov/) compliant, which follows the [W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level AA)](https://www.w3.org/WAI/WCAG20/quickref/). 
+Everyone who works on government websites, including researchers, visual designers, content strategists, developers and project managers, has a hand in making public resources more accessible to the public. By law federal websites need to be [Section 508](https://www.section508.gov/) compliant, which follows the [W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level AA)](https://www.w3.org/WAI/WCAG20/quickref/). 
 
 ## What to check for
 ### Critical
+Failing one of these checks will cause serious problems and/or stop most users of assistive technology from using the site.
+
 * [Site is keyboard accessible.](https://accessibility.18f.gov/keyboard/) All interactions should be accessed with a keyboard
 * [Site is free of keyboard traps.](https://accessibility.18f.gov/keyboard/#keyboard-trap) The keyboard focus is never trapped in a loop
 * [All `form` inputs have explicit labels.](https://accessibility.18f.gov/forms/)
@@ -12,7 +14,35 @@ Everyone who works on government websites, including designers, content strategi
 * [Multimedia is tagged.](https://accessibility.18f.gov/multimedia/) All multimedia has appropriate captioning and audio description
 * [Text has sufficient color contrast.](https://accessibility.18f.gov/color/) All text has a contrast ratio of 4.5:1 with the background
 
-## Tools for testing
+### Less critical
+Failing one of these checks will cause problems or increased frustration for certain users.
+* [Site never loses focus.](https://accessibility.18f.gov/keyboard/) Focus is always visible when moving through the page with the keyboard
+* [Tab order is logical.](https://accessibility.18f.gov/keyboard/)
+* [Form instructions are associated with inputs.](https://accessibility.18f.gov/forms/)
+* [Site doesn’t timeout unexpectedly.](https://accessibility.18f.gov/timeouts/) Identify elements that may “timeout” and verify that the user can request more time
+* [Tables are coded properly.](https://accessibility.18f.gov/tables/) Tables have proper headers and column attributes.
+* [Headings are nested properly.](https://accessibility.18f.gov/headings/) Heading elements are nested in a logical way
+
+### Minor
+Failing one of these checks will cause problems or frustration for a small number of users.
+
+* [Frames are named.](https://accessibility.18f.gov/iframes/) All frames have a name element.
+* [Flashing elements are compliant.](https://accessibility.18f.gov/flashing/) Elements that flash on screen do so at a rate of less than 3 Hz
+* [Language is set.](https://accessibility.18f.gov/language/) The language for the page is set, and the language for sections on the page that differ from the site language are set.
+* [CSS is not required to use the page.](https://accessibility.18f.gov/css/) The page makes sense with or without CSS.
+* [Links are unique and contextual.](https://accessibility.18f.gov/links/) All links can be understood taken alone, i.e ‘Read more - about 508’
+* [Page titles are descriptive.](https://accessibility.18f.gov/page-titles/)
+* [Required plugins are linked on the page.](https://accessibility.18f.gov/plugins/)
+
+### Also consider
+* [Are you testing regularly with a diverse set of users?](https://accessibility.digital.gov/ux/humanize-accessibility/)
+* [Can you quickly understand the main points of the content?](https://accessibility.digital.gov/content-design/plain-language/)
+* [Can you quickly understand the meaning of the page and complete your task?](https://accessibility.digital.gov/visual-design/layout-and-hierarchy/)
+* [Can you easily read and comprehend textual information on the page?](https://accessibility.digital.gov/visual-design/typography/)
+* [Are your touch targets large enough and easy to reach?](https://accessibility.digital.gov/ux/touch-targets/)
+* [Can you understand key information and perform critical tasks on a mobile device?](https://accessibility.digital.gov/visual-design/mobile/)
+
+
 
 ## Resources
 * [18F Accessibility Guide](https://accessibility.18f.gov/)
