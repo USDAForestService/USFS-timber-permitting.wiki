@@ -14,7 +14,6 @@
 * [Usability Test Quality Heuristics](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Test-Quality-Heuristics)
 
 **Technical information**
-* [Technical considerations](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Technical-considerations)
 * [Proposed architecture](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Proposed-architecture)
 
 **Ongoing updates**
