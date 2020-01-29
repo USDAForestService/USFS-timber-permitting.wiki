@@ -3,7 +3,7 @@ This repo contains documentation describing our collaboration with the United St
 
  - **Sponsors** and product managers might want to check out the [sustainment plan](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Sustainment-plan) and the [product roadmap](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Product-roadmap). 
 
- - **Engineers** might want to check out our [technical considerations](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Technical-considerations) and [proposed architecture](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Proposed-architecture).
+ - **Engineers** might want to check out our [proposed architecture](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Proposed-architecture).
 
  - **Designers** might want to check out the [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System), [known design debt](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Known-design-debt), and [first iteration mocks and wireframes](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables).
 
