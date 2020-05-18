@@ -5,6 +5,7 @@
 * **Mark Trammell**, research and design
 * **Greg Walker**, consulting engineer
 * **Miatta Myers**, acquisition specialist
+* **Rebecca Refoy**, account manager
 
 
 ## USFS team
