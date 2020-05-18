@@ -11,7 +11,7 @@ We are building a convenient, interactive online service to give the public the 
 ## Release: MVP
 
 **Goals:**
-* We've launched a pilot firewood permitting system that can handle online firewood permits in three pilot regions. Head [here]() to read more about our pilot plan.  
+* We've launched a pilot firewood permitting system that can handle online firewood permits in three pilot regions. Head [here](https://github.com/USDAForestService/USFS-timber-permitting/wiki/MVP-pilot-plan) to read more about our pilot plan.  
 
 **Pilot assumptions:**
 * No (or very high) seasonal cord limit
