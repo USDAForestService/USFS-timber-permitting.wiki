@@ -9,7 +9,7 @@ We wanted to explore what a MVP, end-to-end online firewood permitting process c
   * [Invision link, for participants](https://gsa.invisionapp.com/share/R3VA86RNPWK)
   * [Invision export, with annotations](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/2019-12--mvp-usability-test/FS%20Timber%20MVP1--invision-export-with-annotations.pdf)
   * [Design assets](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables/online-timber-permitting-ui/2019-12--mvp-usability-test)
-* [Interview protocol](https://docs.google.com/document/d/1FCSKKF9GBlWx7-SVowEHt-5T_FLA012Ng1T5PVjiySo/edit) 
+* [Interview protocol](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Timber%20permitting%20-%20usability%20test%20plan.pdf) 
 
 ### About the prototype
 This prototype assumes a future where users can find and buy many kinds of USFS permits online. The current open forest site provides only Christmas tree permits.
