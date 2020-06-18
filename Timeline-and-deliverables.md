@@ -1,7 +1,14 @@
 # Timeline and deliverables 
 
+## June 2020
+* Kicked off working with the Enterprise Application Development (EAD) team
+* Onboarded participating pilot forests
+
+## May 2020
+* Restarted the project and kicked off phase 2 with Forest Management
+
 ## January 2020
-* The team paused work on 1/7/20 while we wait for the new agreement and funding to be routed and signed 
+* The team paused work on 1/7/20 while we waited for a new agreement and funding to be routed and signed 
 
 ## December 2019
 * Conducted LEO field visit - [LEO field visit summary](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Field-trip-2:-Observing-LEOs-in-the-field) 
