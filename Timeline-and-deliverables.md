@@ -19,7 +19,7 @@
 * [Firewood permitting visioning activity summary](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/Firewood%20permitting%20-%20vision%20activity%20summary.pdf)
 
 ## October 2019
-* Kicked off the timber permitting E&I
+* Kicked off the timber permitting E&I on 10/14/20
 
 ## September 2019
 * Delivered the [Path Analysis report](https://docs.google.com/document/d/1OiVdIgFOLPS3Qb29ODbaxs1j6Y_Tq5ItPKSGsy-WlRs/edit#heading=h.v5efabp5ma22)
