@@ -40,5 +40,5 @@ To better understand the current reality for frontliners involved in firewood pe
 ## Some forests are seeing permit demand spike
 * Some of this comes from temporary free use permits—especially in areas where economics is the main motivator. “4 cords for 20$ is a lot less than propane.”
 * Some are hearing more requests for easy pickings though it is often less common.
-## Lots of diversity across pilot forests
+### Lots of diversity across pilot forests
 * Some offices sell Bureau of Land Management (BLM) permits in the same office.
