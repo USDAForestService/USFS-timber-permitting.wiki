@@ -1,15 +1,15 @@
-# Research goals
+## Research goals
 We wanted to explore the impact of COVID-19 on the end-to-end online firewood permitting process to obtain a baseline understanding of the current context and how it impacts what we've designed. To achieve this, our goals were:
 To understanding aspect to contribute to a forest's uniqueness
 To better understand the current reality for frontliners involved in firewood permitting
-# Who we talked to
+## Who we talked to
 * Idaho Panhandle National Forest - Resource Specialist
 * Grand Mesa Uncompahgre and Gunnison (GMUG) - Specialist
 * Chattahoochee-Oconee National Forest - Timber Resources Specialist
 * Hiawatha National Forest - Specialist
 * Shoshone National Forest - Specialist
 * Product Owner National Forest -Specialist
-# Interview questions
+## Interview questions
 * Tell us a little about your forest and what makes it unique (ecology, geography, legal concerns)?
 * How are people getting firewood right now in your forest? 
 * Describe the current landscape for front liners selling permits.
@@ -27,7 +27,7 @@ To better understand the current reality for frontliners involved in firewood pe
 * How are frontliners interacting with the public?
 * Are there Forest Service folks that you’re particularly concerned about given the current state of things?
 * How does it differ for the public?
-# Key themes
+## Key themes
 ### Perceived demand for home-generated permits
 * Some forests heard directly from potential purchasers that they would prefer or could only use a home-generated option.
 ### Changing conditions due to COVID-19
