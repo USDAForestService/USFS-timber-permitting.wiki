@@ -15,7 +15,7 @@
 * **Brian Schwind**, NRM Director: Technical sponsor for National Forest System
 * **Beth Boddiger**, National TIM Lead: Product Manager
 * **Chris Starling**, District Forest Products Specialist (Region 6): Product Owner
-* **Michelle Niellis**, Resource Sepcialist (Region 6): Product Owner, alternate for Chris 
+* **Michelle Nilius**, Resource Sepcialist (Region 6): Product Owner, alternate for Chris 
 * **Deborah Mclothlin**, Forest Products Modernization Lead: Product champion
 
 ## Vendor team
