@@ -39,6 +39,7 @@ As a law enforcement officer (LEO) or forest protection officer (FPO), I can:
 
 As a forest service employee, I can:
 * view purchase details for permits bought online so that I can help online customers who call with questions about their purchase
+    * NOTE: Open Forest will not store permit data as part of the firewood permitting MVP. Permit data will be securely batched on a nightly basis in .csv format for frontliners and admins to access. Open Forest becoming a system of record so that it can store permit data and support more robust reporting functionality is key to the next major release, but will not be part of the MVP.  We’ve documented trade offs associated with this decision [here](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/SORN%20tradeoffs.pdf).
 
 As a special forest products manager, I can:
 * have funds from online sales distributed to the right place
@@ -48,8 +49,16 @@ As a special forest products manager, I can:
 **Risks:**
 
 * The impact of introducing load tags in areas that don't currently use them is a bit unknown. We know LEOs want them, but the public will have to adjust their current way of working. 
-***
 
+
+**Key integrations/technical milestones:**
+* FPFS
+* POSS
+* Pay.gov
+* Login.gov
+
+
+***
 ## Release 2: Scale up + reporting
 
 **Goals:**
@@ -63,12 +72,17 @@ As a special forest products manager, I can:
 **Key features:**
 * As a permit purchaser, I need to get a permit that I cannot duplicate or re-use without going into an office so that I can't commit fraud. 
 * As a frontliner, I need to be able to look up online purchases so that I can determine if a customer or their household has maxed out their permit for the year. 
-* As an administrator, I need an online permitting system to stop and flag fraudulent purchasers who would not have been issued a permit if they visited the FS office so that I can prevent misuse of forest resources. 
+* As an administrator, I need an online permitting system to stop and flag fraudulent purchasers who would not have been issued a permit if they visited the FS office so that I can prevent misuse of forest resources.  (NOTE: this will require that Open Forest becomes a system of record)
 * As an LEO, I need to know that a permittee's permit is authentic so that I can know they're not committing fraud
+
+**Key integrations/technical milestones:**
+* Open Forest becomes a system of record (i.e. has a SORN) and can store permittee information to better meet frontliner and administrator reporting needs
 
 **Risks:**
 
-Time to amend existing ATO and whether it is needed is unknown
+* Time to amend existing ATO and whether it is needed is unknown
+* Time to get a SORN for Open Forest is unknown
+
 
 ***
 
