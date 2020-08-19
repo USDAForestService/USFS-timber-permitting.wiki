@@ -5,7 +5,7 @@ This repo contains documentation describing our collaboration with the United St
 
  - **Engineers** might want to check out our [proposed architecture](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Proposed-architecture).
 
- - **Designers** might want to check out the [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System), [known design debt](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Known-design-debt), and [first iteration mocks and wireframes](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables).
+ - **Designers** might want to check out the [Open Forest Design System](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Open-Forest-Design-System), [known design debt](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Known-design-debt), [first iteration mocks and wireframes](https://github.com/USDAForestService/USFS-timber-permitting/tree/master/docs/design-deliverables), and [future-state process diagram](https://whimsical.com/Em3ENhBhJS8Eui8EaxvooA).
 
 # Background
 USFS had previously engaged 18F in a Path Analysis with the goal of making recommendations to improve functionality currently provided by legacy systems that enable the sale of timber contracts and forest product permits. Timber sales are an important source of revenue for the USFS. Sales processes are currently enabled by the Timber Information Manager (TIM), a monolithic legacy system built on Oracle forms. USFS has the goal of building integrated, modern tools to streamline forest product delivery processes so that permitting and contracting staff can more efficiently serve the public and respond to changing demands and authorities while increasing active management of forest restoration. 
@@ -48,8 +48,6 @@ A successful solution would
 * the legacy system loses support
 * you are unable to meet users’ need to adapt their workflows in order to comply
 * with policy changes
-
-
 
 ***
 
