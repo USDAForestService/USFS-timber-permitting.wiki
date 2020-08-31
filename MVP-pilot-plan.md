@@ -22,7 +22,8 @@ Most forests in Region 1 meet our primary criteria 1-3 and Firewood permitting p
 Participating forests can expect to: 
 * Identify a main Point of Contact who can
 * Serve as a subject matter expert on their forest’s firewood program for 4-6 months during the development of the application
-* Remote, 1.5-hour kick off meetingAttend a full day kick-off meeting
+* Remote, 1.5-hour kick off meeting
+* Attend a full day kick-off meeting
 * Get access to the” staging” site to review content as it’s developed
 * Set aside ~2  hrs a week to meet with the team to provide feedback and  attend sprint reviews (maybe more in months 2-3, slowing to maybe less than an hour a week in following months)
 * Help the team identify additional subject matter experts, content reviewers, and usability test participants as needed
