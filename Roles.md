@@ -16,7 +16,7 @@
 * **Beth Boddiger**, National TIM Lead: Product Manager
 * **Chris Starling**, District Forest Products Specialist (Region 6): Product Owner
 * **Michelle Nilius**, Resource Sepcialist (Region 6): Product Owner, alternate for Chris 
-* **Deborah Mclothlin**, Forest Products Modernization Lead: Product champion
+* **Vacant**, Forest Products Modernization Lead: Product champion
 
 ## Vendor team
 * **Eric Carlson**, Scrum Master	
