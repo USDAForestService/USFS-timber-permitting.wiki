@@ -56,6 +56,7 @@ As a special forest products manager, I can:
 * POSS
 * Pay.gov
 * Login.gov
+* TIM-NRM (temporary for MVP; will be deprecated before phase 3 roll out)
 
 
 ***
@@ -76,7 +77,10 @@ As a special forest products manager, I can:
 * As an LEO, I need to know that a permittee's permit is authentic so that I can know they're not committing fraud
 
 **Key integrations/technical milestones:**
+* USFS admins have an integrated reporting interface
 * Open Forest becomes a system of record (i.e. has a SORN) and can store permittee information to better meet frontliner and administrator reporting needs
+* EDW/CDW
+* Deprecate TIM-NRM connection
 
 **Risks:**
 
