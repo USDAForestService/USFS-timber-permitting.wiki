@@ -63,12 +63,13 @@ As a special forest products manager, I can:
 ## Release 2: Scale up + reporting
 
 **Goals:**
-* The deployment of a fraud resistant, self-print firewood permit that can scale to forests that have complex firewood programs and use load tags
+* Members of public, frontline FS employees, and FS Law Enforcement officers who want to purchase/offer online firewood permits and load tags are able to opt in
 
 **Metrics:**
-* We have sold at least one fraud-resistant permit via the online system
-* administrators have a unified reporting interface
+* We have sold at least one fraud-resistant permit via the online system (this one may change)
+* Administrators have a unified reporting interface
 * FS and contract team can evolve the product with limited 18F help
+* Forests have completed self-service on-boarding experience, editing and uploading content
 
 **Key features:**
 * As a permit purchaser, I need to get a permit that I cannot duplicate or re-use without going into an office so that I can't commit fraud. 
