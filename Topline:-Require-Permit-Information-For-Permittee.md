@@ -13,7 +13,7 @@ We wanted to identify and recommend any handbook changes that may be needed to (
 * Purchase form needs additional input for "Drivers License Number" as text field:
 > * This input field should allow a user to securely enter information (only revealing the last four digits of the license number)
 > * Truncated "Permittee Identification" will be auto-populate permittee printed on FS2400-1 (with the Permittee Identification Type as 'Driver's License')
-* Pilot forest will provide one district and ranger to be listed on the Fs2400-1
+* Pilot forest will provide one district and ranger to be listed on the FS2400-1
 * User-flow will require small modifications to provide an optimal introductory of notification for opt-in PII usage
 * Add additional checkbox on purchase online form for users to acknowledgments regarding PII needed to proceed in purchasing a firewood permit 
  
