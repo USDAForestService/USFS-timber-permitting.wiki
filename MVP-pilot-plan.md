@@ -29,7 +29,8 @@ In addition to these high-level objectives, Table 1 describes how we’ll measur
 |USFS staff spend less time processing permit applications |USFS staff have more time to spend on other things |Decrease in % of permit applications completed in person over time*|
 |Forest service tech and tech-adjacent staff are more experienced with modern software development practices |Staff steer vendors to  modern practices; the app in production is built to be flexible, adaptable, and secure, and it meets users needs |% compliance with new QASP; % decrease in avg time it takes for GitHub issues to get from ready > done |
 |A first-time firewood permit buyer understands the process as well as if they'd gone into an office |People who’ve never purchased a permit in an office before are buying them online |% of firewood harvesting non-compliant contacts for online sales is no higher than for in-office sales|
-|Essential financial and reporting data are accurately and successfully transferred to correct targets |No questions from FS staff about transactional items; Administrative items are being self administered / edited by FS staff |CDW/gPAS reports are accurate; Rejection rates at transactional levels; FS staff survey re: administrative functions; % of financial system inaccuracies online permit data is no higher than for in-office sales
+|Essential financial and reporting data are accurately and successfully transferred to correct targets |No questions from FS staff about transactional items; Administrative items are being self administered / edited by FS staff |CDW/gPAS reports are accurate; Rejection rates at transactional levels; FS staff survey re: administrative functions; % of financial system inaccuracies online permit data is no higher than for in-office sales|
+
 *May need to adjust for fewer firewood compliance stops and in-office permit sales because of COVID-19.
 
 ## Pilot scope
