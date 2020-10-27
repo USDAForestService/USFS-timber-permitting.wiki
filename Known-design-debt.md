@@ -19,7 +19,7 @@ Currently, the login.gov process looks and feels different from Open Forest, and
 * [Experimented with different button styles that preview login.gov branding](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/logingov-intro/FS%20MVP1--login.gov-preview-buttons.jpg) before users are redirected to a new website. 
 * [Investigated other identity proofing companies](https://docs.google.com/spreadsheets/d/1PcHE83oxaQkCO_pSmyiUkiILsUsF_vJrGrl_MUksuug/edit#gid=0) 
 * [Mock-up of 'Buy a firewood permit' branded with Login.gov](https://github.com/USDAForestService/USFS-timber-permitting/issues/110)
-* Plan for usability testing: If Login.gov is required for use, then usability testing should occur after implementation, as it will better represent the login/checkout flow, and changes to the design would be minor. If Login.gov is only optional, usability testing should occur prior to implementation based on the hypothesis that it may be too significant a hurdle for people interested in purchasing a permit.
+* Usability testing is needed: If Login.gov is required for use, then usability testing should occur after implementation, as it will better represent the login/checkout flow, and changes to the design would be minor. If Login.gov is only optional, usability testing should occur prior to implementation based on the hypothesis that it may be too significant a hurdle for people interested in purchasing a permit:How do users perceive the relationship between login.gov and the USFS.
 
 ## Printable load tag design
 ### The problem
