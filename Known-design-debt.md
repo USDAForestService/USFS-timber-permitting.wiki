@@ -35,7 +35,8 @@ If load tags were printable, permit purchasers would need to learn how to tag th
 * [Designed an initial printable load tag](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/printable-load-tags/2019-12--mvp-usability-test/FS%20MVP1--11.0--Printable-load-tag.png) and [tested it with users](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Test-1:-Online-permit-buying-flow-and-printable-load-tags). We learned that we need clearer instructions on what permit purchasers need to attach the tag to their load. [We also got helpful feedback from other 18F designers on how we might improve instruction visuals and the tag's layout.](https://app.mural.co/t/gsa6/m/gsa6/1576278051923/de110b46bfa9ef3ac6715ac7057f952d8b3ea65f)
 * [Got feedback from FS LEOs and legal staff for on our initial printable load tag design](https://docs.google.com/document/d/1vz6A0pETZShtSnbMCgWyILFdJZVkYlZb5caZFQ45gHE/edit?folder=1OlKHs8CMYMtryyLuij2pFpcm1fu1aqaD#heading=h.h4gb2cawjsha)
 * Started to investigate high contrast pattern tiles that could signal a valid permit to LEOs from a distance. This would need to be tested under real world scenarios (is it identifiable on the back of a moving vehicle) and design specs would then be needed to develop a library of tiles to provide enough distinct patterns for different forests and years. 
-
+* [Load tag design for firewood gathering](https://github.com/USDAForestService/USFS-timber-permitting/issues/181) was tested with LEOs and based on findings needs adjustments, which should then be tested. 
+* Load tags also need to be tested with permit purchasers to understand whether they can successfully use them (print, fold, know how to notch the tag, what to write on the tag & when, and where to put the load tag).
 
 # For future states
 ## Forest and permit selection
