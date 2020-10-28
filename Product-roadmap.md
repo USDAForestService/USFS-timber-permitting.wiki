@@ -69,7 +69,7 @@ As a special forest products manager, I can:
 * We have sold at least one fraud-resistant permit via the online system (this one may change)
 * Administrators have a unified reporting interface
 * FS and contract team can evolve the product with limited 18F help
-* Forests have completed self-service on-boarding experience, editing and uploading content
+* Forests have a self-service on-boarding experience and a way to editing and upload content
 
 **Key features:**
 * As a permit purchaser, I need to get a permit that I cannot duplicate or re-use without going into an office so that I can't commit fraud. 
