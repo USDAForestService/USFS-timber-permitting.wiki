@@ -1,5 +1,13 @@
 # Timeline and deliverables 
 
+## November 2020
+* Paused work on the project due to inability to bring on a product owner to guide the work
+
+## October 2020
+* Completed temporary integration with NRM/TIM
+* Completed integration with pay.gov
+* Completed integration with FPFS
+
 ## June 2020
 * Kicked off working with the Enterprise Application Development (EAD) team
 * Onboarded participating pilot forests
