@@ -2,7 +2,8 @@
 
 ## 18F team
 * **Melissa Braxton**, product management and strategy 
-* **Mark Trammell**, research and design
+* **Mark Trammell**, strategy
+* **Julie Strothman**, research and design
 * **Greg Walker**, consulting engineer
 * **Miatta Myers**, acquisition specialist
 * **Rebecca Refoy**, account manager
@@ -14,8 +15,7 @@
 * **Dave Wilson**, Sale Prep/Authorities Forester, Washington Office, (Acting for Gary Church)
 * **Brian Schwind**, NRM Director: Technical sponsor for National Forest System
 * **Beth Boddiger**, National TIM Lead: Product Manager
-* **Chris Starling**, District Forest Products Specialist (Region 6): Product Owner
-* **Michelle Nilius**, Resource Sepcialist (Region 6): Product Owner, alternate for Chris 
+* **Vacant**, Product Owner
 * **Vacant**, Forest Products Modernization Lead: Product champion
 
 ## Vendor team
