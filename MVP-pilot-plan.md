@@ -35,9 +35,9 @@ In addition to these high-level objectives, Table 1 describes how we’ll measur
 
 ## Pilot scope
 We are beginning with 7 pilot forests in regions 1, 2, 8, and 9, to capture regional variability in areas that do and do not currently require load tags. We are planning a phased roll out. The online firewood permitting pilot will roll out in phases to different regions as follows:
-* By 11/30 in Region 8 and 9 forests: George-Washington Jefferson, Hiawatha, and Chattahoochee-Oconee
-* By 12/11 in Region 2 forests: GMUG and Shoshone
-* Around 1/1/21 in Region 1 forests: Idaho Panhandle and Flathead 
+* Phase 1 Region 8 and 9 forests: George-Washington Jefferson, Hiawatha, and Chattahoochee-Oconee
+* Phase 2 in Region 2 forests: GMUG and Shoshone
+* Phase 3 in Region 1 forests: Idaho Panhandle and Flathead 
 
 We will run the pilot for a minimum of 3 months in order to collect the data needed to evaluate the pilot’s success (see Table 1). During that time, the product team can continue to refine the application and begin work on the second major release.
 
