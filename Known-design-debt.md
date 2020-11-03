@@ -2,25 +2,6 @@ There are parts of this project that we know will need additional attention in t
 
 # For MVP
 
-## Identity verification
-
-### The problem
-Frontliners must verify users' identity when they purchase a firewood permit. The team explored using login.gov to handle online identity verification, which is approved and used for [the online special use permits pilot site](https://openforest.fs.usda.gov/mbs). To verify identity with login.gov, users must create an account (authorization) and then verify their identity (identity proofing) on the login.gov website.
-
-Currently, the login.gov process looks and feels different from Open Forest, and takes considerable effort from users to complete. Assuming an online firewood permitting site uses login.gov, it would need to:
-
-* Communicate that login.gov is a trusted government resource that is used by the Forest Service
-* Prepare users to see login.gov during their firewood purchasing journey
-* Set the appropriate expectations with users when they start the login.gov authentication and identity proofing process
-
-### What we've done so far
-* Learned more about what the account authorization and identity proofing flow looks like on login.gov.
-* [Looked at how other login.gov partners introduce login.gov](https://app.mural.co/t/gsa6/m/gsa6/1576856402736/51bd7ea20e81b6a87e698a91e27cb342bb425064), and saw divergent approaches. Some mentioned login.gov by name, while others gave no indication that the user would go to a different website.
-* [Experimented with different button styles that preview login.gov branding](https://github.com/USDAForestService/USFS-timber-permitting/blob/master/docs/design-deliverables/online-timber-permitting-ui/logingov-intro/FS%20MVP1--login.gov-preview-buttons.jpg) before users are redirected to a new website. 
-* [Investigated other identity proofing companies](https://docs.google.com/spreadsheets/d/1PcHE83oxaQkCO_pSmyiUkiILsUsF_vJrGrl_MUksuug/edit#gid=0) 
-* [Mock-up of 'Buy a firewood permit' branded with Login.gov](https://github.com/USDAForestService/USFS-timber-permitting/issues/110)
-* Usability testing is needed: If Login.gov is required for use, then usability testing should occur after implementation, as it will better represent the login/checkout flow, and changes to the design would be minor. If Login.gov is only optional, usability testing should occur prior to implementation based on the hypothesis that it may be too significant a hurdle for people interested in purchasing a permit:How do users perceive the relationship between login.gov and the USFS.
-
 ## Printable load tag design
 ### The problem
 Law enforcement officers (LEOs) use load tags to enforce regulations in many national forests. Load tags signal to LEOs that the driver purchased a permit and help prevent unnecessary traffic stops. In a future where firewood permits are purchased online, we investigated how a printable load tag could operate. 
