@@ -27,7 +27,7 @@ This is a qualitative study consisting of 3-5 participants who are LEOs for fore
 
 * Most LEOs like the visual design​ 
 * Much express value for color coordination per year​ 
-​* Some concerns that this might be ripe for fraud—using it over and over.​ 
+* Some concerns that this could be used for fraud - multiple time use.
 
 ## Results and insights
 
