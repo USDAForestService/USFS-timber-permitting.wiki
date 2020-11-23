@@ -34,7 +34,7 @@
 * [Topline: Require Permit Information For Permittee](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Topline:-Require-Permit-Information-For-Permittee)
 * [Usability Test 2: Firewood Landing Page (September 2020)
 ](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Testing-Firewood-Landing-Page-(September-2020))
-* [Usability Test 3: Load Tag (September 2029)
-](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Testing---Firewood-Load-Tag-(September-2029))
+* [Usability Test 3: Load Tag (September 2020)
+](https://github.com/USDAForestService/USFS-timber-permitting/wiki/Usability-Testing---Firewood-Load-Tag-(September-2020))
 
 
