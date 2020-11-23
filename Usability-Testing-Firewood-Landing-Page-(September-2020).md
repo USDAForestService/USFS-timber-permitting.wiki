@@ -35,7 +35,8 @@ Qualitative study consisting of 3-5 participants who have participated in the fi
 ## Results and insights
 
 * Overall Positive Experience
-* UI Changes (Non-MVP) - Ensure full process is available next round of testing
+* UI Changes (Non-MVP) 
+* Ensure full process is available next round of testing
 
 ​
 ​
